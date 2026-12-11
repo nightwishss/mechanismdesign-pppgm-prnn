@@ -1,0 +1,14 @@
+{
+  "d": 2,
+  "n": 15,
+  "K": 2,
+  "seed": 1,
+  "train_size": 2000,
+  "validation_size": 256,
+  "test_size": 300,
+  "distribution": "independent Uniform([0,1]^d)",
+  "train_seed": 102215,
+  "validation_seed": 10102215,
+  "test_seed": 20102215,
+  "public_partition_seed": 1001
+}

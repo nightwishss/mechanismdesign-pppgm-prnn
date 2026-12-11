@@ -1,0 +1,28 @@
+{
+  "format": "context-anchor-parameters-v1",
+  "scenario": "stable_context",
+  "name": "quantile_m4",
+  "seed": 0,
+  "count": 4,
+  "constant": false,
+  "statistics": {
+    "longitudinal_quartiles": [
+      -0.2810184955596924,
+      0.27974772453308105
+    ],
+    "perpendicular_median": 0.0001790504902601242,
+    "historical_values_used": 20000,
+    "fixed_public_center": [
+      0.5,
+      0.5
+    ]
+  },
+  "predictor_kind": "quantile",
+  "state": {
+    "predictor.a": [
+      -0.2810184955596924,
+      0.27974772453308105
+    ],
+    "predictor.b": 0.0001790504902601242
+  }
+}

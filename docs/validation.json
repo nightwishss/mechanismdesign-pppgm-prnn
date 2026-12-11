@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-11",
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.2.2",
+    "numpy": "1.26.4"
+  },
+  "core_unit_tests": {
+    "passed": 15
+  },
+  "context_unit_tests": {
+    "passed": 4
+  },
+  "cpu_smoke": {
+    "training_steps": 3,
+    "method_seed_rows": 22,
+    "passed": true
+  },
+  "uniform_full_training_reproduction": {
+    "seeds": 3,
+    "starts": 3,
+    "updates_per_start": 500,
+    "all_18_output_array_sets_match_exactly": true
+  },
+  "uniform_numpy_reconstruction": {
+    "method_seed_runs": 18,
+    "maximum_absolute_cost_error": 7.152557373046875e-07
+  },
+  "context_saved_parameter_replay": {
+    "method_scenario_seed_results": 30,
+    "cost_and_gain_metrics_maximum_absolute_difference": 0.0
+  },
+  "numeric_results": {
+    "source_hashes_checked": 704,
+    "main_method_seed_results": 241,
+    "uniform_method_seed_results": 18,
+    "context_method_scenario_seed_results": 30,
+    "search_audit_seeds": 3,
+    "tables_matched": 12
+  },
+  "full_main_model_retraining": "Not repeated during packaging; the fixed-budget training scripts are supplied."
+}

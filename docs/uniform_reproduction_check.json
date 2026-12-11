@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-11",
+  "seeds": 3,
+  "starts_per_seed": 3,
+  "updates_per_start": 500,
+  "array_comparisons": [
+    {
+      "seed": 0,
+      "method": "no_phantom",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 0,
+      "method": "old_frozen_replay",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 0,
+      "method": "symmetric",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 0,
+      "method": "role_diagonal",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 0,
+      "method": "role_horizontal",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 0,
+      "method": "validation_selected",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 1,
+      "method": "no_phantom",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 1,
+      "method": "old_frozen_replay",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 1,
+      "method": "symmetric",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 1,
+      "method": "role_diagonal",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 1,
+      "method": "role_horizontal",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 1,
+      "method": "validation_selected",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 2,
+      "method": "no_phantom",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 2,
+      "method": "old_frozen_replay",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 2,
+      "method": "symmetric",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 2,
+      "method": "role_diagonal",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 2,
+      "method": "role_horizontal",
+      "all_arrays_exact_match": true
+    },
+    {
+      "seed": 2,
+      "method": "validation_selected",
+      "all_arrays_exact_match": true
+    }
+  ],
+  "all_numeric_arrays_exact_match": true
+}

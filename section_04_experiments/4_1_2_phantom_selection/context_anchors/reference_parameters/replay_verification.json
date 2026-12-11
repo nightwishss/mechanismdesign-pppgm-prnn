@@ -1,0 +1,15 @@
+{
+  "rows_recomputed": 30,
+  "test_profiles_per_seed": 1000,
+  "audit_profiles": 128,
+  "audit_agents": 10,
+  "audit_candidates": 154,
+  "maximum_absolute_errors": {
+    "social_cost": 0,
+    "mean_gain": 0,
+    "mean_profile_max_gain": 0,
+    "max_detected_gain": 0
+  },
+  "training_updates_executed": 0,
+  "passed": true
+}

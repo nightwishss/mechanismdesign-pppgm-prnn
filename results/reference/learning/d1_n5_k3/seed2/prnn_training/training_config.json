@@ -1,0 +1,37 @@
+{
+  "kind": "prnn_training",
+  "config": {
+    "d": 1,
+    "n": 5,
+    "K": 3,
+    "steps": 1000,
+    "batch_size": 64,
+    "lr_mech": 0.0003,
+    "weight_decay": 0.0001,
+    "adv_lr": 0.0003,
+    "mu": 50.0,
+    "lambda0": 0.1,
+    "lambda_update_every": 25,
+    "lambda_cap": 500.0,
+    "inc_agent_sample": 1,
+    "use_soft_hinge": true,
+    "hinge_beta": 30.0,
+    "agg_cfg": {
+      "agg": "max",
+      "smooth_alpha": 20.0,
+      "cvar_alpha": 0.9
+    },
+    "adv_steps": 1,
+    "adv_samples": 8,
+    "ent_coef": 0.001,
+    "baseline_momentum": 0.95,
+    "reward_temp": 0.5,
+    "d_model": 128,
+    "n_heads": 4,
+    "n_enc_layers": 2,
+    "n_dec_layers": 2,
+    "dropout": 0.0,
+    "out_tau": 1.5,
+    "seed": 2
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "passed": true,
+  "arithmetic": "exact rational",
+  "regrouping": {
+    "truth_preliminary": [
+      "0",
+      "10"
+    ],
+    "deviation_preliminary": [
+      "0",
+      "10"
+    ],
+    "truth_final": [
+      "0",
+      "10"
+    ],
+    "deviation_final": [
+      "4",
+      "10"
+    ],
+    "deviation_groups_one_based": [
+      [
+        1,
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "true_agent3_costs": [
+      "9/2",
+      "3/2"
+    ]
+  },
+  "coalition": {
+    "truth_facilities": [
+      "2",
+      "8"
+    ],
+    "deviated_facilities": [
+      "0",
+      "10"
+    ],
+    "members": [
+      3,
+      4
+    ],
+    "true_costs_before": [
+      "2",
+      "2"
+    ],
+    "true_costs_after": [
+      "0",
+      "0"
+    ]
+  },
+  "deduplication": {
+    "truth_output": "0",
+    "deviated_output": "1/2",
+    "true_costs": [
+      "1/2",
+      "0"
+    ]
+  }
+}

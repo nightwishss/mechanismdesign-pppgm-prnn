@@ -1,0 +1,76 @@
+{
+  "method": "pp_pgm_no_phantoms",
+  "data": {
+    "d": 2,
+    "n": 5,
+    "K": 3,
+    "seed": 1,
+    "train_size": 2000,
+    "validation_size": 256,
+    "test_size": 300,
+    "distribution": "independent Uniform([0,1]^d)",
+    "train_seed": 102305,
+    "validation_seed": 10102305,
+    "test_seed": 20102305,
+    "public_partition_seed": 1001
+  },
+  "summary": {
+    "social_cost": 0.8605483770370483,
+    "mean_cost": 0.1721096783876419,
+    "social_cost_profile_sd": 0.36838671565055847,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0,
+    "p99_detected_gain": 0.0
+  },
+  "requested_evaluation": {
+    "profiles": 128,
+    "agents": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": 50,
+    "lr": 0.05,
+    "restarts": 4,
+    "random_candidates": 32,
+    "seed": 8001,
+    "gradient": false,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "mechanism_sha256": "7fab92ec42bf7e1e2b0a819d572ceaf80215aa12af7f9c17f8c4e9a9e15182db"
+  },
+  "evaluation_protocol": {
+    "steps": 0,
+    "step_size": 0.05,
+    "restarts": 0,
+    "random_candidates": 32,
+    "boundary_candidates": true,
+    "grid_points": 0,
+    "seed": 8001,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "candidate_chunk_size": 4,
+    "gradient": false,
+    "agent_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "best_so_far": true,
+    "truthful_candidate_included": true,
+    "model_mode_during_evaluation": "eval",
+    "per_agent_gradient_reduction": "sum",
+    "gain_interpretation": "detected lower estimate of maximum unilateral gain; not a certificate",
+    "elapsed_seconds": 0.3390170829370618
+  },
+  "evaluation_seconds": 0.345855166669935,
+  "metadata": {},
+  "regret_interpretation": "detected unilateral gain; lower estimate of maximum possible gain",
+  "cost_profiles": 300,
+  "regret_profiles": 128
+}

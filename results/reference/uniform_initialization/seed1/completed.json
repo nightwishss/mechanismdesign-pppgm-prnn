@@ -1,0 +1,211 @@
+{
+  "rows": [
+    {
+      "method": "no_phantom",
+      "seed": 1,
+      "test_profiles": 300,
+      "social_cost": 2.7712202072143555,
+      "profile_sd": 0.4944312870502472,
+      "paired_difference_vs_no_phantom": 0.0,
+      "improvement_pct_vs_no_phantom": 0.0,
+      "coordinate_output_equal_to_no_phantom_fraction": 1.0,
+      "whole_output_equal_to_no_phantom_fraction": 1.0,
+      "explicit_numpy_multiset_median_max_error": 0.0,
+      "phantoms": null,
+      "validation_sc": 2.7890563011169434
+    },
+    {
+      "method": "old_frozen_replay",
+      "seed": 1,
+      "test_profiles": 300,
+      "social_cost": 2.7713992595672607,
+      "profile_sd": 0.49407920241355896,
+      "paired_difference_vs_no_phantom": 0.00017876744095701724,
+      "improvement_pct_vs_no_phantom": -0.006461137905716896,
+      "coordinate_output_equal_to_no_phantom_fraction": 0.9900000095367432,
+      "whole_output_equal_to_no_phantom_fraction": 0.9633333086967468,
+      "explicit_numpy_multiset_median_max_error": 0.0,
+      "phantoms": [
+        [
+          [
+            0.06859440356492996,
+            0.08597191423177719
+          ],
+          [
+            0.9168158173561096,
+            0.8986524343490601
+          ]
+        ],
+        [
+          [
+            0.09144681692123413,
+            0.0769602432847023
+          ],
+          [
+            0.9189302325248718,
+            0.8931018114089966
+          ]
+        ]
+      ],
+      "validation_sc": 2.7894973754882812,
+      "selected_step": 500
+    },
+    {
+      "method": "symmetric",
+      "seed": 1,
+      "test_profiles": 300,
+      "social_cost": 2.77156925201416,
+      "profile_sd": 0.4942897856235504,
+      "paired_difference_vs_no_phantom": 0.00034841179149225354,
+      "improvement_pct_vs_no_phantom": -0.012595347128808498,
+      "coordinate_output_equal_to_no_phantom_fraction": 0.9866666793823242,
+      "whole_output_equal_to_no_phantom_fraction": 0.949999988079071,
+      "explicit_numpy_multiset_median_max_error": 0.0,
+      "phantoms": [
+        [
+          [
+            0.08084232360124588,
+            0.08588367700576782
+          ],
+          [
+            0.9175826907157898,
+            0.9021904468536377
+          ]
+        ],
+        [
+          [
+            0.0866069421172142,
+            0.07885134965181351
+          ],
+          [
+            0.9094164967536926,
+            0.889978289604187
+          ]
+        ]
+      ],
+      "validation_sc": 2.789644956588745,
+      "selected_step": 500
+    },
+    {
+      "method": "role_diagonal",
+      "seed": 1,
+      "test_profiles": 300,
+      "social_cost": 2.7573814392089844,
+      "profile_sd": 0.47829076647758484,
+      "paired_difference_vs_no_phantom": -0.013839242048561573,
+      "improvement_pct_vs_no_phantom": 0.49937453866004944,
+      "coordinate_output_equal_to_no_phantom_fraction": 0.07000000029802322,
+      "whole_output_equal_to_no_phantom_fraction": 0.0,
+      "explicit_numpy_multiset_median_max_error": 0.0,
+      "phantoms": [
+        [
+          [
+            0.23064640164375305,
+            0.10874980688095093
+          ],
+          [
+            0.11756625026464462,
+            0.24001288414001465
+          ]
+        ],
+        [
+          [
+            0.8838257193565369,
+            0.7562538981437683
+          ],
+          [
+            0.7529734969139099,
+            0.9021920561790466
+          ]
+        ]
+      ],
+      "validation_sc": 2.774195909500122,
+      "selected_step": 425
+    },
+    {
+      "method": "role_horizontal",
+      "seed": 1,
+      "test_profiles": 300,
+      "social_cost": 2.75795578956604,
+      "profile_sd": 0.47972652316093445,
+      "paired_difference_vs_no_phantom": -0.013265193440020084,
+      "improvement_pct_vs_no_phantom": 0.47864899039268494,
+      "coordinate_output_equal_to_no_phantom_fraction": 0.49166667461395264,
+      "whole_output_equal_to_no_phantom_fraction": 0.0,
+      "explicit_numpy_multiset_median_max_error": 0.0,
+      "phantoms": [
+        [
+          [
+            0.15827009081840515,
+            0.11632455140352249
+          ],
+          [
+            0.08049634844064713,
+            0.8886485695838928
+          ]
+        ],
+        [
+          [
+            0.9149187207221985,
+            0.16424134373664856
+          ],
+          [
+            0.8619690537452698,
+            0.8831455111503601
+          ]
+        ]
+      ],
+      "validation_sc": 2.733341693878174,
+      "selected_step": 475
+    },
+    {
+      "method": "validation_selected",
+      "seed": 1,
+      "test_profiles": 300,
+      "social_cost": 2.75795578956604,
+      "profile_sd": 0.47972652316093445,
+      "paired_difference_vs_no_phantom": -0.013265193440020084,
+      "improvement_pct_vs_no_phantom": 0.47864899039268494,
+      "coordinate_output_equal_to_no_phantom_fraction": 0.49166667461395264,
+      "whole_output_equal_to_no_phantom_fraction": 0.0,
+      "explicit_numpy_multiset_median_max_error": 0.0,
+      "phantoms": [
+        [
+          [
+            0.15827009081840515,
+            0.11632455140352249
+          ],
+          [
+            0.08049634844064713,
+            0.8886485695838928
+          ]
+        ],
+        [
+          [
+            0.9149187207221985,
+            0.16424134373664856
+          ],
+          [
+            0.8619690537452698,
+            0.8831455111503601
+          ]
+        ]
+      ],
+      "validation_sc": 2.733341693878174,
+      "selected_from": "role_horizontal"
+    }
+  ],
+  "selection": {
+    "seed": 1,
+    "method": "role_horizontal",
+    "validation_scores": {
+      "no_phantom": 2.7890563011169434,
+      "symmetric": 2.789644956588745,
+      "role_diagonal": 2.774195909500122,
+      "role_horizontal": 2.733341693878174
+    },
+    "rule": "minimum validation SC among no-phantom and the three frozen branch checkpoints; listed order resolves exact ties",
+    "test_used": false
+  },
+  "complete": true
+}

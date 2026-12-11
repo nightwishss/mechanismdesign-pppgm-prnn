@@ -1,0 +1,47 @@
+{
+  "format": "context-anchor-parameters-v1",
+  "scenario": "latent_translation",
+  "name": "context_constant",
+  "seed": 1,
+  "count": 0,
+  "constant": true,
+  "statistics": {
+    "longitudinal_quartiles": [
+      -0.2791597247123718,
+      0.2808590531349182
+    ],
+    "perpendicular_median": -0.0005625952035188675,
+    "historical_values_used": 20000,
+    "fixed_public_center": [
+      0.5,
+      0.5
+    ]
+  },
+  "predictor_kind": "affine",
+  "state": {
+    "predictor.linear.weight": [
+      [
+        -0.2809782326221466,
+        0.005507932044565678
+      ],
+      [
+        0.0067300195805728436,
+        -0.26315873861312866
+      ],
+      [
+        0.28210270404815674,
+        0.015571946278214455
+      ],
+      [
+        0.002338065765798092,
+        0.28763604164123535
+      ]
+    ],
+    "predictor.linear.bias": [
+      0.4942828118801117,
+      0.49989011883735657,
+      0.49077650904655457,
+      0.5092045664787292
+    ]
+  }
+}

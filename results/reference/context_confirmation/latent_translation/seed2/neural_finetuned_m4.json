@@ -1,0 +1,59 @@
+{
+  "scenario": "latent_translation",
+  "seed": 2,
+  "method": "neural_finetuned_m4",
+  "count": 4,
+  "validation_sc": 0.6688047051429749,
+  "selected_from": null,
+  "social_cost": 0.681144118309021,
+  "mean_cost": 0.06811440736055374,
+  "social_cost_profile_sd": 0.294955313205719,
+  "paired_delta_vs_no_phantom": -0.5242199897766113,
+  "improvement_pct_vs_no_phantom": 43.490596771240234,
+  "mean_gain": 0.0,
+  "mean_profile_max_gain": 0.0,
+  "max_detected_gain": 0.0,
+  "anchor_displacement_mean": 0.279901385307312,
+  "test_profiles": 1000,
+  "audit_profiles": 128,
+  "audit_agents": 10,
+  "audit_candidates_per_agent": 154,
+  "new_training_or_selection": false,
+  "protocol": {
+    "scope": "one post-diagnostic frozen-model controls suite; no training or selection",
+    "scenario_names": [
+      "stable_context",
+      "latent_translation"
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "d": 2,
+    "n": 10,
+    "K": 2,
+    "methods": [
+      "no_phantom",
+      "quantile_m4",
+      "neural_finetuned_m4",
+      "context_constant",
+      "corner_m4",
+      "shared_quantile",
+      "shared_neural"
+    ],
+    "test_size": 1000,
+    "test_stream": "700000000 + 100000000*scenario_index + 100000*seed + 30000000",
+    "source_main_test_offset": 20000000,
+    "training_updates": 0,
+    "corner_rule": "q1_j=1[u_j<0], q2_j=1[u_j>=0]; public direction only; group5 m4",
+    "shared_rules": "same frozen source anchors; each facility uses all10 reports plus9copies = global box projection",
+    "shared_rule_interpretation": "partition ablation without reoptimization, not the best all-agent mechanism",
+    "source_selection": "Parameters selected using training and validation data are frozen before independent test evaluation; test profiles are not used for selection",
+    "audit_profiles": 128,
+    "audit_agents": 10,
+    "audit_grid_side": 11,
+    "audit_random_candidates": 32,
+    "audit_interpretation": "finite detected gains; SP requires structural proof"
+  }
+}

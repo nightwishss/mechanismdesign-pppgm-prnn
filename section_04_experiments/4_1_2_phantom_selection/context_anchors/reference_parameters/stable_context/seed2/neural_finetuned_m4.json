@@ -1,0 +1,47 @@
+{
+  "format": "context-anchor-parameters-v1",
+  "scenario": "stable_context",
+  "name": "neural_finetuned_m4",
+  "seed": 2,
+  "count": 4,
+  "constant": false,
+  "statistics": {
+    "longitudinal_quartiles": [
+      -0.27977830171585083,
+      0.27970442175865173
+    ],
+    "perpendicular_median": -0.0004400331526994705,
+    "historical_values_used": 20000,
+    "fixed_public_center": [
+      0.5,
+      0.5
+    ]
+  },
+  "predictor_kind": "affine",
+  "state": {
+    "predictor.linear.weight": [
+      [
+        -0.28405284881591797,
+        -0.001533225178718567
+      ],
+      [
+        8.759964839555323e-05,
+        -0.2795986533164978
+      ],
+      [
+        0.2863559424877167,
+        0.0010448333341628313
+      ],
+      [
+        0.0010232063941657543,
+        0.2806639075279236
+      ]
+    ],
+    "predictor.linear.bias": [
+      0.49912577867507935,
+      0.49475038051605225,
+      0.49893268942832947,
+      0.5034903883934021
+    ]
+  }
+}

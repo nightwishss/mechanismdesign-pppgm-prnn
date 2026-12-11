@@ -1,0 +1,14 @@
+{
+  "method": "no_phantom",
+  "seed": 2,
+  "test_profiles": 300,
+  "social_cost": 2.7034058570861816,
+  "profile_sd": 0.4346797466278076,
+  "paired_difference_vs_no_phantom": 0.0,
+  "improvement_pct_vs_no_phantom": 0.0,
+  "coordinate_output_equal_to_no_phantom_fraction": 1.0,
+  "whole_output_equal_to_no_phantom_fraction": 1.0,
+  "explicit_numpy_multiset_median_max_error": 0.0,
+  "phantoms": null,
+  "validation_sc": 2.7869091033935547
+}

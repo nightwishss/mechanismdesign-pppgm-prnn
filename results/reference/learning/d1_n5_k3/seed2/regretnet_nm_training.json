@@ -1,0 +1,188 @@
+{
+  "kind": "regretnet_nm",
+  "config": {
+    "n": 5,
+    "K": 3,
+    "steps": 1000,
+    "batch_size": 64,
+    "seed": 2,
+    "moulin_lr": 0.03,
+    "regret_lr": 0.005,
+    "pairwise_peaks": 5,
+    "penalty": 10.0,
+    "lambda_every": 50,
+    "log_every": 50
+  },
+  "history": [
+    {
+      "step": 1,
+      "mean_cost_train": 0.2507183849811554,
+      "pairwise_proxy": 2.421438694000244e-08,
+      "lambda": 0.0,
+      "validation_sc": 1.1901839971542358,
+      "elapsed_seconds": 0.020405208691954613
+    },
+    {
+      "step": 50,
+      "mean_cost_train": 0.08191470056772232,
+      "pairwise_proxy": 0.00016443105414509773,
+      "lambda": 0.0016443105414509773,
+      "validation_sc": 0.41371840238571167,
+      "elapsed_seconds": 0.44538962468504906
+    },
+    {
+      "step": 100,
+      "mean_cost_train": 0.0845700055360794,
+      "pairwise_proxy": 0.000499124638736248,
+      "lambda": 0.0066355569288134575,
+      "validation_sc": 0.41340819001197815,
+      "elapsed_seconds": 0.7946527088060975
+    },
+    {
+      "step": 150,
+      "mean_cost_train": 0.08265580981969833,
+      "pairwise_proxy": 0.0006980665493756533,
+      "lambda": 0.01361622242256999,
+      "validation_sc": 0.41208046674728394,
+      "elapsed_seconds": 1.1020580837503076
+    },
+    {
+      "step": 200,
+      "mean_cost_train": 0.08745306730270386,
+      "pairwise_proxy": 0.0007473805453628302,
+      "lambda": 0.021090027876198292,
+      "validation_sc": 0.413740873336792,
+      "elapsed_seconds": 1.4216591250151396
+    },
+    {
+      "step": 250,
+      "mean_cost_train": 0.0758022740483284,
+      "pairwise_proxy": 0.0006877214182168245,
+      "lambda": 0.027967242058366537,
+      "validation_sc": 0.4104915261268616,
+      "elapsed_seconds": 1.8659480419009924
+    },
+    {
+      "step": 300,
+      "mean_cost_train": 0.08860593289136887,
+      "pairwise_proxy": 0.0010754952672868967,
+      "lambda": 0.038722194731235504,
+      "validation_sc": 0.41149935126304626,
+      "elapsed_seconds": 2.3906253748573363
+    },
+    {
+      "step": 350,
+      "mean_cost_train": 0.07957711815834045,
+      "pairwise_proxy": 0.0010653340723365545,
+      "lambda": 0.04937553545460105,
+      "validation_sc": 0.41565993428230286,
+      "elapsed_seconds": 2.8935862090438604
+    },
+    {
+      "step": 400,
+      "mean_cost_train": 0.08137887716293335,
+      "pairwise_proxy": 0.002600687788799405,
+      "lambda": 0.0753824133425951,
+      "validation_sc": 0.410675972700119,
+      "elapsed_seconds": 3.409664749633521
+    },
+    {
+      "step": 450,
+      "mean_cost_train": 0.07998896390199661,
+      "pairwise_proxy": 0.0032582248095422983,
+      "lambda": 0.10796466143801808,
+      "validation_sc": 0.4072754979133606,
+      "elapsed_seconds": 3.9128261669538915
+    },
+    {
+      "step": 500,
+      "mean_cost_train": 0.08069542795419693,
+      "pairwise_proxy": 0.0038039465434849262,
+      "lambda": 0.14600412687286735,
+      "validation_sc": 0.40642863512039185,
+      "elapsed_seconds": 4.425396999809891
+    },
+    {
+      "step": 550,
+      "mean_cost_train": 0.0825948417186737,
+      "pairwise_proxy": 0.003967458847910166,
+      "lambda": 0.185678715351969,
+      "validation_sc": 0.4121696949005127,
+      "elapsed_seconds": 4.939794666599482
+    },
+    {
+      "step": 600,
+      "mean_cost_train": 0.08701031655073166,
+      "pairwise_proxy": 0.004453000146895647,
+      "lambda": 0.23020871682092547,
+      "validation_sc": 0.4037657380104065,
+      "elapsed_seconds": 5.475467958953232
+    },
+    {
+      "step": 650,
+      "mean_cost_train": 0.0821877047419548,
+      "pairwise_proxy": 0.007348391693085432,
+      "lambda": 0.3036926337517798,
+      "validation_sc": 0.3964327275753021,
+      "elapsed_seconds": 6.053319166880101
+    },
+    {
+      "step": 700,
+      "mean_cost_train": 0.08044618368148804,
+      "pairwise_proxy": 0.004496768582612276,
+      "lambda": 0.34866031957790256,
+      "validation_sc": 0.40330201387405396,
+      "elapsed_seconds": 6.5932944170199335
+    },
+    {
+      "step": 750,
+      "mean_cost_train": 0.0754510685801506,
+      "pairwise_proxy": 0.006191503722220659,
+      "lambda": 0.41057535680010915,
+      "validation_sc": 0.39218848943710327,
+      "elapsed_seconds": 7.095989083871245
+    },
+    {
+      "step": 800,
+      "mean_cost_train": 0.07693957537412643,
+      "pairwise_proxy": 0.004822873044759035,
+      "lambda": 0.4588040872476995,
+      "validation_sc": 0.3893588185310364,
+      "elapsed_seconds": 7.589136916678399
+    },
+    {
+      "step": 850,
+      "mean_cost_train": 0.08022817224264145,
+      "pairwise_proxy": 0.007996550761163235,
+      "lambda": 0.5387695948593318,
+      "validation_sc": 0.38449639081954956,
+      "elapsed_seconds": 8.077635583933443
+    },
+    {
+      "step": 900,
+      "mean_cost_train": 0.07534430921077728,
+      "pairwise_proxy": 0.006054411642253399,
+      "lambda": 0.5993137112818658,
+      "validation_sc": 0.37847551703453064,
+      "elapsed_seconds": 8.593853999860585
+    },
+    {
+      "step": 950,
+      "mean_cost_train": 0.07796517014503479,
+      "pairwise_proxy": 0.007531097624450922,
+      "lambda": 0.674624687526375,
+      "validation_sc": 0.37672266364097595,
+      "elapsed_seconds": 9.220008374657482
+    },
+    {
+      "step": 1000,
+      "mean_cost_train": 0.07942594587802887,
+      "pairwise_proxy": 0.003961428999900818,
+      "lambda": 0.7142389775253832,
+      "validation_sc": 0.3803597092628479,
+      "elapsed_seconds": 9.81758699985221
+    }
+  ],
+  "elapsed_seconds": 9.820594541728497,
+  "status": "PyTorch reference implementation; not author-code reproduction"
+}

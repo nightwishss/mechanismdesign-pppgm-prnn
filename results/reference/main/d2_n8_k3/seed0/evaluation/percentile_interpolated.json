@@ -1,0 +1,82 @@
+{
+  "method": "percentile_interpolated",
+  "data": {
+    "d": 2,
+    "n": 8,
+    "K": 3,
+    "seed": 0,
+    "train_size": 2000,
+    "validation_size": 256,
+    "test_size": 300,
+    "distribution": "independent Uniform([0,1]^d)",
+    "train_seed": 2308,
+    "validation_seed": 10002308,
+    "test_seed": 20002308,
+    "public_partition_seed": 1000
+  },
+  "summary": {
+    "social_cost": 1.8337255716323853,
+    "mean_cost": 0.22921569645404816,
+    "social_cost_profile_sd": 0.3853002190589905,
+    "mean_gain": 0.006763354875147343,
+    "mean_profile_max_gain": 0.031071115285158157,
+    "max_detected_gain": 0.08812325447797775,
+    "p99_detected_gain": 0.05917088646441697
+  },
+  "requested_evaluation": {
+    "profiles": 128,
+    "agents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "steps": 50,
+    "lr": 0.05,
+    "restarts": 4,
+    "random_candidates": 32,
+    "seed": 8000,
+    "gradient": false,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "mechanism_sha256": "659e1cbaf1936470bf5af7f0b60f9db8578f59215d14f6617935a8436a5f8547"
+  },
+  "evaluation_protocol": {
+    "steps": 0,
+    "step_size": 0.05,
+    "restarts": 0,
+    "random_candidates": 32,
+    "boundary_candidates": true,
+    "grid_points": 0,
+    "seed": 8000,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "candidate_chunk_size": 4,
+    "gradient": false,
+    "agent_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "best_so_far": true,
+    "truthful_candidate_included": true,
+    "model_mode_during_evaluation": "eval",
+    "per_agent_gradient_reduction": "sum",
+    "gain_interpretation": "detected lower estimate of maximum unilateral gain; not a certificate",
+    "elapsed_seconds": 0.12337862467393279
+  },
+  "evaluation_seconds": 0.12868412490934134,
+  "metadata": {},
+  "regret_interpretation": "detected unilateral gain; lower estimate of maximum possible gain",
+  "cost_profiles": 300,
+  "regret_profiles": 128
+}

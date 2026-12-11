@@ -1,0 +1,27 @@
+{
+  "files": [
+    {
+      "file": "src/core.py",
+      "sha256": "70dcaee9d45e81ef65212d776057cc667851aa043288e193e82cfc5ea943a8af",
+      "source_sha256": "e0d818990d85b74694d555c7d6dfd13117001a15ceca5cdd65e6ccac6811a4c2",
+      "numerical_ast_unchanged": true
+    },
+    {
+      "file": "src/learning_baselines.py",
+      "sha256": "78beeb649ec4a2e8538c07465a0ac3bb7e765b15109be3f93110c72f0ac2903c",
+      "source_sha256": "c3e8768f13f2f3319c6d7e793893de1497ae684b099bbe0bf28fa18c051211a8",
+      "numerical_ast_unchanged": true
+    },
+    {
+      "file": "src/phantom_fit.py",
+      "sha256": "c07b51c7c0bd56d9601fef25ae36f88e854def3b3f74b7b8691203357517c4ba",
+      "source_sha256": "67e7c3ebae178fe6139787293b2256a1770e00cee9305f0d633a1072033bd56b",
+      "numerical_ast_unchanged": true
+    }
+  ],
+  "runner_change": "Portable output paths and descriptive metadata; numerical algorithms are unchanged.",
+  "section_wrappers": "Portable paths and fixed protocol arguments.",
+  "uniform_port": "Original optimizer/evaluation routines; numeric NPZ/JSON input storage and portable CLI.",
+  "context_port": "Same formulas, random streams, optimization budgets and validation rule; numeric JSON parameter storage and portable CLI.",
+  "source_identity": "Source hashes identify the implementation used for the reported runs; packaged hashes identify these files. Numerical ASTs match after excluding docstrings."
+}

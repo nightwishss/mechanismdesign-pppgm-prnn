@@ -1,0 +1,171 @@
+{
+  "kind": "offline_fixed_phantoms",
+  "phantoms": [
+    [
+      [
+        0.06859440356492996,
+        0.08597191423177719
+      ],
+      [
+        0.9168158173561096,
+        0.8986524343490601
+      ]
+    ],
+    [
+      [
+        0.09144681692123413,
+        0.0769602432847023
+      ],
+      [
+        0.9189302325248718,
+        0.8931018114089966
+      ]
+    ]
+  ],
+  "config": {
+    "K": 2,
+    "d": 2,
+    "public_seed": 1001,
+    "seed": 1,
+    "count_per_group": 2,
+    "steps": 500,
+    "lr": 0.03,
+    "batch_size": 128,
+    "optimizer": "Adam",
+    "objective": "mean total nearest-facility Euclidean cost"
+  },
+  "history": [
+    {
+      "step": 1,
+      "training_sc": 2.928579807281494,
+      "validation_sc": 2.887848377227783,
+      "elapsed_seconds": 0.019325375091284513
+    },
+    {
+      "step": 25,
+      "training_sc": 2.8250575065612793,
+      "validation_sc": 2.805321216583252,
+      "elapsed_seconds": 0.16129554202780128
+    },
+    {
+      "step": 50,
+      "training_sc": 2.7592930793762207,
+      "validation_sc": 2.794156551361084,
+      "elapsed_seconds": 0.33900929195806384
+    },
+    {
+      "step": 75,
+      "training_sc": 2.766535520553589,
+      "validation_sc": 2.791855812072754,
+      "elapsed_seconds": 0.5016432502306998
+    },
+    {
+      "step": 100,
+      "training_sc": 2.7367539405822754,
+      "validation_sc": 2.7910103797912598,
+      "elapsed_seconds": 0.6712939171120524
+    },
+    {
+      "step": 125,
+      "training_sc": 2.753448009490967,
+      "validation_sc": 2.7905545234680176,
+      "elapsed_seconds": 0.8459899579174817
+    },
+    {
+      "step": 150,
+      "training_sc": 2.7363266944885254,
+      "validation_sc": 2.7902743816375732,
+      "elapsed_seconds": 1.0223860829137266
+    },
+    {
+      "step": 175,
+      "training_sc": 2.824885368347168,
+      "validation_sc": 2.7900428771972656,
+      "elapsed_seconds": 1.2188274171203375
+    },
+    {
+      "step": 200,
+      "training_sc": 2.7728631496429443,
+      "validation_sc": 2.7898659706115723,
+      "elapsed_seconds": 1.3846648330800235
+    },
+    {
+      "step": 225,
+      "training_sc": 2.7996678352355957,
+      "validation_sc": 2.78975510597229,
+      "elapsed_seconds": 1.5420668330043554
+    },
+    {
+      "step": 250,
+      "training_sc": 2.813417911529541,
+      "validation_sc": 2.7896883487701416,
+      "elapsed_seconds": 1.6944454172626138
+    },
+    {
+      "step": 275,
+      "training_sc": 2.801919460296631,
+      "validation_sc": 2.789658784866333,
+      "elapsed_seconds": 1.8689731671474874
+    },
+    {
+      "step": 300,
+      "training_sc": 2.7635087966918945,
+      "validation_sc": 2.7896387577056885,
+      "elapsed_seconds": 2.0195246669463813
+    },
+    {
+      "step": 325,
+      "training_sc": 2.789201021194458,
+      "validation_sc": 2.7895970344543457,
+      "elapsed_seconds": 2.1942762918770313
+    },
+    {
+      "step": 350,
+      "training_sc": 2.757221221923828,
+      "validation_sc": 2.789524793624878,
+      "elapsed_seconds": 2.3563175830058753
+    },
+    {
+      "step": 375,
+      "training_sc": 2.7961223125457764,
+      "validation_sc": 2.789562940597534,
+      "elapsed_seconds": 2.515359917189926
+    },
+    {
+      "step": 400,
+      "training_sc": 2.7572171688079834,
+      "validation_sc": 2.789625644683838,
+      "elapsed_seconds": 2.671289250254631
+    },
+    {
+      "step": 425,
+      "training_sc": 2.7443313598632812,
+      "validation_sc": 2.789581775665283,
+      "elapsed_seconds": 2.831728792283684
+    },
+    {
+      "step": 450,
+      "training_sc": 2.835076332092285,
+      "validation_sc": 2.7895920276641846,
+      "elapsed_seconds": 2.965693542268127
+    },
+    {
+      "step": 475,
+      "training_sc": 2.759082078933716,
+      "validation_sc": 2.789574146270752,
+      "elapsed_seconds": 3.124171458184719
+    },
+    {
+      "step": 500,
+      "training_sc": 2.765782356262207,
+      "validation_sc": 2.7894976139068604,
+      "elapsed_seconds": 3.2864085002802312
+    }
+  ],
+  "validation_sc": 2.7894976139068604,
+  "selected_step": 500,
+  "validation_sc_no_phantoms": 2.7890563011169434,
+  "elapsed_seconds": 3.2868743329308927,
+  "selection": "minimum validation SC among evaluated fixed-count iterates",
+  "guarantee": "SP from frozen parameters; no optimizer/global-efficiency guarantee"
+}

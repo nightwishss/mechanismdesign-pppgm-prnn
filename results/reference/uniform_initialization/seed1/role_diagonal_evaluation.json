@@ -1,0 +1,35 @@
+{
+  "method": "role_diagonal",
+  "seed": 1,
+  "test_profiles": 300,
+  "social_cost": 2.7573814392089844,
+  "profile_sd": 0.47829076647758484,
+  "paired_difference_vs_no_phantom": -0.013839242048561573,
+  "improvement_pct_vs_no_phantom": 0.49937453866004944,
+  "coordinate_output_equal_to_no_phantom_fraction": 0.07000000029802322,
+  "whole_output_equal_to_no_phantom_fraction": 0.0,
+  "explicit_numpy_multiset_median_max_error": 0.0,
+  "phantoms": [
+    [
+      [
+        0.23064640164375305,
+        0.10874980688095093
+      ],
+      [
+        0.11756625026464462,
+        0.24001288414001465
+      ]
+    ],
+    [
+      [
+        0.8838257193565369,
+        0.7562538981437683
+      ],
+      [
+        0.7529734969139099,
+        0.9021920561790466
+      ]
+    ]
+  ],
+  "validation_sc": 2.774195909500122
+}

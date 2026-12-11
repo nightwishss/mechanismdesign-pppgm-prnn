@@ -1,0 +1,28 @@
+{
+  "format": "context-anchor-parameters-v1",
+  "scenario": "latent_translation",
+  "name": "quantile_m4",
+  "seed": 0,
+  "count": 4,
+  "constant": false,
+  "statistics": {
+    "longitudinal_quartiles": [
+      -0.2731546461582184,
+      0.28481748700141907
+    ],
+    "perpendicular_median": 0.0012885360047221184,
+    "historical_values_used": 20000,
+    "fixed_public_center": [
+      0.5,
+      0.5
+    ]
+  },
+  "predictor_kind": "quantile",
+  "state": {
+    "predictor.a": [
+      -0.2731546461582184,
+      0.28481748700141907
+    ],
+    "predictor.b": 0.0012885360047221184
+  }
+}

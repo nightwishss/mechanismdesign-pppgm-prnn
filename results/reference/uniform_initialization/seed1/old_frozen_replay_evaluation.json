@@ -1,0 +1,35 @@
+{
+  "method": "old_frozen_replay",
+  "seed": 1,
+  "test_profiles": 300,
+  "social_cost": 2.7713992595672607,
+  "profile_sd": 0.49407920241355896,
+  "paired_difference_vs_no_phantom": 0.00017876744095701724,
+  "improvement_pct_vs_no_phantom": -0.006461137905716896,
+  "coordinate_output_equal_to_no_phantom_fraction": 0.9900000095367432,
+  "whole_output_equal_to_no_phantom_fraction": 0.9633333086967468,
+  "explicit_numpy_multiset_median_max_error": 0.0,
+  "phantoms": [
+    [
+      [
+        0.06859440356492996,
+        0.08597191423177719
+      ],
+      [
+        0.9168158173561096,
+        0.8986524343490601
+      ]
+    ],
+    [
+      [
+        0.09144681692123413,
+        0.0769602432847023
+      ],
+      [
+        0.9189302325248718,
+        0.8931018114089966
+      ]
+    ]
+  ],
+  "validation_sc": 2.7894973754882812
+}

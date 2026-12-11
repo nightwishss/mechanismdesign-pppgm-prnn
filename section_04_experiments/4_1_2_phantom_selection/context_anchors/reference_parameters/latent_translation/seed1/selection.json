@@ -1,0 +1,22 @@
+{
+  "quantile_selected": {
+    "chosen_method": "quantile_m4",
+    "count": 4,
+    "validation_sc": 0.978488564491272,
+    "candidate_scores": {
+      "no_phantom": 1.2389295101165771,
+      "quantile_m2": 1.1355175971984863,
+      "quantile_m4": 0.978488564491272
+    }
+  },
+  "neural_finetuned_selected": {
+    "chosen_method": "neural_finetuned_m4",
+    "count": 4,
+    "validation_sc": 0.690345287322998,
+    "candidate_scores": {
+      "no_phantom": 1.2389295101165771,
+      "neural_finetuned_m2": 0.9422720074653625,
+      "neural_finetuned_m4": 0.690345287322998
+    }
+  }
+}

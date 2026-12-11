@@ -1,0 +1,125 @@
+{
+  "method": "pp_pgm_learned_phantoms",
+  "data": {
+    "d": 2,
+    "n": 10,
+    "K": 2,
+    "seed": 1,
+    "train_size": 2000,
+    "validation_size": 256,
+    "test_size": 300,
+    "distribution": "independent Uniform([0,1]^d)",
+    "train_seed": 102210,
+    "validation_seed": 10102210,
+    "test_seed": 20102210,
+    "public_partition_seed": 1001
+  },
+  "summary": {
+    "social_cost": 2.7713992595672607,
+    "mean_cost": 0.27713993191719055,
+    "social_cost_profile_sd": 0.49407920241355896,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0,
+    "p99_detected_gain": 0.0
+  },
+  "requested_evaluation": {
+    "profiles": 128,
+    "agents": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "steps": 50,
+    "lr": 0.05,
+    "restarts": 4,
+    "random_candidates": 32,
+    "seed": 8001,
+    "gradient": false,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "mechanism_sha256": "f80cc93c491bd64258f290207ec508224970704388dc4ebd54ea03bbc850c144",
+    "evaluation_implementation_sha256": "d9ef896084dc97ac984876853619151aa50f1fdb752faede348da9562e4f5d60",
+    "test_tensor_sha256": "a5730db287bd60be32e459253125e16add2f3e37eb23a898b3221926c0f5a087",
+    "protocol_version": "unilateral-best-so-far-v1"
+  },
+  "evaluation_protocol": {
+    "steps": 0,
+    "step_size": 0.05,
+    "restarts": 0,
+    "random_candidates": 32,
+    "boundary_candidates": true,
+    "grid_points": 0,
+    "seed": 8001,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "candidate_chunk_size": 4,
+    "gradient": false,
+    "agent_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "best_so_far": true,
+    "truthful_candidate_included": true,
+    "model_mode_during_evaluation": "eval",
+    "per_agent_gradient_reduction": "sum",
+    "gain_interpretation": "detected lower estimate of maximum unilateral gain; not a certificate",
+    "elapsed_seconds": 1.0948237502016127
+  },
+  "evaluation_seconds": 1.1057024169713259,
+  "metadata": {
+    "fitting": {
+      "K": 2,
+      "d": 2,
+      "public_seed": 1001,
+      "seed": 1,
+      "count_per_group": 2,
+      "steps": 500,
+      "lr": 0.03,
+      "batch_size": 128,
+      "optimizer": "Adam",
+      "objective": "mean total nearest-facility Euclidean cost"
+    },
+    "validation_sc": 2.7894976139068604,
+    "phantoms": [
+      [
+        [
+          0.06859440356492996,
+          0.08597191423177719
+        ],
+        [
+          0.9168158173561096,
+          0.8986524343490601
+        ]
+      ],
+      [
+        [
+          0.09144681692123413,
+          0.0769602432847023
+        ],
+        [
+          0.9189302325248718,
+          0.8931018114089966
+        ]
+      ]
+    ]
+  },
+  "regret_interpretation": "detected unilateral gain; lower estimate of maximum possible gain",
+  "cost_profiles": 300,
+  "regret_profiles": 128
+}

@@ -1,0 +1,98 @@
+{
+  "stable_context/seed0/no_phantom.json": {
+    "source_file": "design_pilot/stable_context/seed0/no_phantom.pt",
+    "source_sha256": "82c751726a2bdcc01ddb2876a63df204bacff162d090649ddb129a8a60dafa2f"
+  },
+  "stable_context/seed0/quantile_m4.json": {
+    "source_file": "design_pilot/stable_context/seed0/quantile_m4.pt",
+    "source_sha256": "3551ccf3e88b104f98356c2fc27d0c5033b6a8ea5ceea2be7a565d9c1d4eb1ff"
+  },
+  "stable_context/seed0/neural_finetuned_m4.json": {
+    "source_file": "design_pilot/stable_context/seed0/neural_finetuned_m4.pt",
+    "source_sha256": "815a053c5967d424d7d7aacaac9c1ec97a80ae8f575db9ef16a0eeaa0b3a11d3"
+  },
+  "stable_context/seed0/context_constant.json": {
+    "source_file": "design_pilot/stable_context/seed0/context_constant.pt",
+    "source_sha256": "26058eeb63685bfb7e65dcdd67546ed795cdd7aaaf11e15da21dabc15bceb8d6"
+  },
+  "stable_context/seed1/no_phantom.json": {
+    "source_file": "design_pilot/stable_context/seed1/no_phantom.pt",
+    "source_sha256": "fe1507f07e818c05bd453ec3ddf8ae31ff44fa989e755f944f429844cbfd05d1"
+  },
+  "stable_context/seed1/quantile_m4.json": {
+    "source_file": "design_pilot/stable_context/seed1/quantile_m4.pt",
+    "source_sha256": "d1da9348e75485cbaefe8370e3b5b8d2e335e61fafb66fe756f49cc533effb1c"
+  },
+  "stable_context/seed1/neural_finetuned_m4.json": {
+    "source_file": "design_pilot/stable_context/seed1/neural_finetuned_m4.pt",
+    "source_sha256": "fd5e50b3ce100fe248799b0ce99301c00604d34f1f0a76e4e558c138c789295e"
+  },
+  "stable_context/seed1/context_constant.json": {
+    "source_file": "design_pilot/stable_context/seed1/context_constant.pt",
+    "source_sha256": "c4fb5ff4a46232989cf31225e59b3ea384066efd941aca8a1c9e185ed4fb65d9"
+  },
+  "stable_context/seed2/no_phantom.json": {
+    "source_file": "design_pilot/stable_context/seed2/no_phantom.pt",
+    "source_sha256": "fc1f37983b836447ac9173ed3676bc8deda7fa52e8665f218c189aa1ca168853"
+  },
+  "stable_context/seed2/quantile_m4.json": {
+    "source_file": "design_pilot/stable_context/seed2/quantile_m4.pt",
+    "source_sha256": "9f65a15fc90e0c312c0968f5957c49e07fe37072e30b66e52210ebb411956270"
+  },
+  "stable_context/seed2/neural_finetuned_m4.json": {
+    "source_file": "design_pilot/stable_context/seed2/neural_finetuned_m4.pt",
+    "source_sha256": "6dc2a9dc4d4dc299bd2228ad14255e66a6ba957df5b95b8cf63546e6f201effa"
+  },
+  "stable_context/seed2/context_constant.json": {
+    "source_file": "design_pilot/stable_context/seed2/context_constant.pt",
+    "source_sha256": "c6939d55e4e4b9719a85d0f2f597535476446f9e4fbbe984782bbfd7a8d26bf9"
+  },
+  "latent_translation/seed0/no_phantom.json": {
+    "source_file": "design_pilot/latent_translation/seed0/no_phantom.pt",
+    "source_sha256": "804aac00ce8c6633c4d865f883cc1f2517b959ba0c889a650c7d1cae67dc589d"
+  },
+  "latent_translation/seed0/quantile_m4.json": {
+    "source_file": "design_pilot/latent_translation/seed0/quantile_m4.pt",
+    "source_sha256": "b2f136cab8793d7468ffa24f30366568c799340b53cebb7e6e9833ab9144d128"
+  },
+  "latent_translation/seed0/neural_finetuned_m4.json": {
+    "source_file": "design_pilot/latent_translation/seed0/neural_finetuned_m4.pt",
+    "source_sha256": "a2adb6dcda892cd0b749a7ae38e172dcb82b0ed334421cfc37754e1e8139052d"
+  },
+  "latent_translation/seed0/context_constant.json": {
+    "source_file": "design_pilot/latent_translation/seed0/context_constant.pt",
+    "source_sha256": "e22776147dbaba3a39fc34411b9e2c715562dd1cfacc5d73e371363e0b60ecf1"
+  },
+  "latent_translation/seed1/no_phantom.json": {
+    "source_file": "design_pilot/latent_translation/seed1/no_phantom.pt",
+    "source_sha256": "080817870645a53f1bd4d98d4a9a07f2add80cf70d3cf872bdcceeac23b88e2d"
+  },
+  "latent_translation/seed1/quantile_m4.json": {
+    "source_file": "design_pilot/latent_translation/seed1/quantile_m4.pt",
+    "source_sha256": "c16dd7d1f85b64b407e24e9bc78faff42e1dc0f67a9a51279b2e7563653867ef"
+  },
+  "latent_translation/seed1/neural_finetuned_m4.json": {
+    "source_file": "design_pilot/latent_translation/seed1/neural_finetuned_m4.pt",
+    "source_sha256": "f585b3ca629a3146eb0be92552f8052d2df13f0163cba8c0ef9eff2cdc1da8f4"
+  },
+  "latent_translation/seed1/context_constant.json": {
+    "source_file": "design_pilot/latent_translation/seed1/context_constant.pt",
+    "source_sha256": "9e0513ac46ce478e0979539350050760182130f08104debf96d68ff68fbd06e2"
+  },
+  "latent_translation/seed2/no_phantom.json": {
+    "source_file": "design_pilot/latent_translation/seed2/no_phantom.pt",
+    "source_sha256": "b4a20486d424fdf98872cd9850044c8bd15a8092a1b3f261aaee5ecd2aaeab9a"
+  },
+  "latent_translation/seed2/quantile_m4.json": {
+    "source_file": "design_pilot/latent_translation/seed2/quantile_m4.pt",
+    "source_sha256": "397aeada39440ff286e34e44201598a52edab297f2ed71027042fff188744009"
+  },
+  "latent_translation/seed2/neural_finetuned_m4.json": {
+    "source_file": "design_pilot/latent_translation/seed2/neural_finetuned_m4.pt",
+    "source_sha256": "bb30a90d581cbbd2cf05c0f32eefd877bbf7c3452b208dd060677fa7556f9c9f"
+  },
+  "latent_translation/seed2/context_constant.json": {
+    "source_file": "design_pilot/latent_translation/seed2/context_constant.pt",
+    "source_sha256": "87f6c0cd001b871a2c708d8a24be3697fd7f48f0ef12586e1ce5e1e9b4a01375"
+  }
+}

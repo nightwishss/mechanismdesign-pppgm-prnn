@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-10",
+  "purpose": "Uniform phantom initialization comparison using the same data, public partition, and two phantoms per group",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "d": 2,
+  "n": 10,
+  "K": 2,
+  "data": "Shared Uniform data: train 2000, validation 256, test 300 per seed",
+  "public_partition_seed": "1000 + seed; identical across branches and counterfactual reports",
+  "phantoms_per_group": 2,
+  "initialization_centers": {
+    "symmetric": [
+      [
+        [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      ],
+      [
+        [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      ]
+    ],
+    "role_diagonal": [
+      [
+        [
+          0.3333333333333333,
+          0.3333333333333333
+        ],
+        [
+          0.3333333333333333,
+          0.3333333333333333
+        ]
+      ],
+      [
+        [
+          0.6666666666666666,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          0.6666666666666666
+        ]
+      ]
+    ],
+    "role_horizontal": [
+      [
+        [
+          0.25,
+          0.5
+        ],
+        [
+          0.25,
+          0.5
+        ]
+      ],
+      [
+        [
+          0.75,
+          0.5
+        ],
+        [
+          0.75,
+          0.5
+        ]
+      ]
+    ]
+  },
+  "noise": "One shared Gaussian tensor per seed, SD .05, added to all branch centers; clip initial values to [.01,.99]",
+  "parameters": "8 unconstrained logits, sigmoid to [0,1]",
+  "optimizer": "Adam",
+  "learning_rate": 0.03,
+  "steps_per_branch": 500,
+  "batch_size": 128,
+  "batch_stream": "Identical precomputed indices across all three branches within seed",
+  "checkpoint_evaluation": "initialization, step 1, and every 25 steps",
+  "checkpoint_selection": "minimum validation SC; keep earliest step on exact tie",
+  "candidate_selection_order": [
+    "no_phantom",
+    "symmetric",
+    "role_diagonal",
+    "role_horizontal"
+  ],
+  "candidate_selection": "minimum validation SC among no-phantom and the three frozen branch checkpoints; listed order resolves exact ties",
+  "total_training_budget": "3 branches x 500 updates per seed = 1500; the single-start comparison uses 500 updates per seed",
+  "test_policy": "No test-cost access until all three checkpoints and candidate choice for the seed are frozen; no post-test extra candidate or tuning",
+  "single_start_reference": "Evaluate the saved single-start phantom parameters separately from the three CPU initialization runs.",
+  "device": "CPU",
+  "threads": 1,
+  "script_sha256": "03eb7db75e880cfd9e12a86affd7cc59ad13adbeeaf4703048ed69334e67410e",
+  "core_sha256": "e0d818990d85b74694d555c7d6dfd13117001a15ceca5cdd65e6ccac6811a4c2",
+  "input_sha256": {
+    "seed0/data.pt": "d08afeec13a93f3d82dca6d8d3a6b2f7ca1d4c8804ef2d0b9c4364f5d372ba72",
+    "seed1/data.pt": "4a776c91c54d4e14b80303b0023ae3b0f8e929f67883c31b41af9c6dadfb924a",
+    "seed2/data.pt": "4d748098df47f6b784fa10553f07739e2307c439d9e8e4dd4e7cccbcf86b99c2"
+  }
+}

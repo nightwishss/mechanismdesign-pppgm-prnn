@@ -1,0 +1,20 @@
+{
+  "rows_recomputed": 30,
+  "test_profiles_per_seed": 1000,
+  "audit_profiles": 128,
+  "audit_agents": 10,
+  "audit_candidates": 154,
+  "maximum_absolute_errors": {
+    "social_cost": 0,
+    "mean_gain": 0,
+    "mean_profile_max_gain": 0,
+    "max_detected_gain": 0
+  },
+  "training_updates_executed": 0,
+  "passed": true,
+  "unit_tests_passed": 4,
+  "cli_verify_reference_cost_wrapper_passed": true,
+  "reference_parameters_format": "JSON (24 model states; no pickle)",
+  "absolute_paths_in_packaged_source_or_reference_data": false,
+  "runtime_outputs": "JSON, CSV, NPZ only"
+}

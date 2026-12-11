@@ -1,0 +1,12 @@
+{
+  "seed": 2,
+  "method": "role_horizontal",
+  "validation_scores": {
+    "no_phantom": 2.7869091033935547,
+    "symmetric": 2.787757396697998,
+    "role_diagonal": 2.7405667304992676,
+    "role_horizontal": 2.714305877685547
+  },
+  "rule": "minimum validation SC among no-phantom and the three frozen branch checkpoints; listed order resolves exact ties",
+  "test_used": false
+}

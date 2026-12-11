@@ -1,0 +1,272 @@
+[
+  {
+    "scenario": "stable_context",
+    "seed": 0,
+    "method": "no_phantom",
+    "social_cost": 1.216367483139038,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 0,
+    "method": "quantile_m4",
+    "social_cost": 0.5568821430206299,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 0,
+    "method": "corner_m4",
+    "social_cost": 0.7051487565040588,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 0,
+    "method": "neural_finetuned_m4",
+    "social_cost": 0.5547446608543396,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 0,
+    "method": "context_constant",
+    "social_cost": 0.5046504735946655,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 1,
+    "method": "no_phantom",
+    "social_cost": 1.194421410560608,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 1,
+    "method": "quantile_m4",
+    "social_cost": 0.5627273321151733,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 1,
+    "method": "corner_m4",
+    "social_cost": 0.7048693299293518,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 1,
+    "method": "neural_finetuned_m4",
+    "social_cost": 0.5613914132118225,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 1,
+    "method": "context_constant",
+    "social_cost": 0.500159740447998,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 2,
+    "method": "no_phantom",
+    "social_cost": 1.2255040407180786,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 2,
+    "method": "quantile_m4",
+    "social_cost": 0.5420729517936707,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 2,
+    "method": "corner_m4",
+    "social_cost": 0.6784992814064026,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 2,
+    "method": "neural_finetuned_m4",
+    "social_cost": 0.539310872554779,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "stable_context",
+    "seed": 2,
+    "method": "context_constant",
+    "social_cost": 0.5025967955589294,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 0,
+    "method": "no_phantom",
+    "social_cost": 1.2361044883728027,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 0,
+    "method": "quantile_m4",
+    "social_cost": 0.995884120464325,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 0,
+    "method": "corner_m4",
+    "social_cost": 0.6876790523529053,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 0,
+    "method": "neural_finetuned_m4",
+    "social_cost": 0.6776651740074158,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 0,
+    "method": "context_constant",
+    "social_cost": 1.3307278156280518,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 1,
+    "method": "no_phantom",
+    "social_cost": 1.2505894899368286,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 1,
+    "method": "quantile_m4",
+    "social_cost": 0.9848537445068359,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 1,
+    "method": "corner_m4",
+    "social_cost": 0.6955684423446655,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 1,
+    "method": "neural_finetuned_m4",
+    "social_cost": 0.6838419437408447,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 1,
+    "method": "context_constant",
+    "social_cost": 1.3060193061828613,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 2,
+    "method": "no_phantom",
+    "social_cost": 1.2053639888763428,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 2,
+    "method": "quantile_m4",
+    "social_cost": 0.9981644749641418,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 2,
+    "method": "corner_m4",
+    "social_cost": 0.6938886046409607,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 2,
+    "method": "neural_finetuned_m4",
+    "social_cost": 0.681144118309021,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  },
+  {
+    "scenario": "latent_translation",
+    "seed": 2,
+    "method": "context_constant",
+    "social_cost": 1.3293555974960327,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0
+  }
+]

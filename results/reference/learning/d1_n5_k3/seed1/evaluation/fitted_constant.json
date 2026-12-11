@@ -1,0 +1,95 @@
+{
+  "method": "fitted_constant",
+  "data": {
+    "d": 1,
+    "n": 5,
+    "K": 3,
+    "seed": 1,
+    "train_size": 2000,
+    "validation_size": 256,
+    "test_size": 300,
+    "distribution": "independent Uniform([0,1]^d)",
+    "train_seed": 101305,
+    "validation_seed": 10101305,
+    "test_seed": 20101305,
+    "public_partition_seed": 1001
+  },
+  "summary": {
+    "social_cost": 0.4180065989494324,
+    "mean_cost": 0.08360131829977036,
+    "social_cost_profile_sd": 0.10671845078468323,
+    "mean_gain": 0.0,
+    "mean_profile_max_gain": 0.0,
+    "max_detected_gain": 0.0,
+    "p99_detected_gain": 0.0
+  },
+  "requested_evaluation": {
+    "profiles": 128,
+    "agents": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": 50,
+    "lr": 0.05,
+    "restarts": 4,
+    "random_candidates": 32,
+    "seed": 8001,
+    "gradient": false,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "mechanism_sha256": "cfd7a16bc2091311c945038306a5c5f202d0ae774657bf8b227f88e79a2f2b46",
+    "evaluation_implementation_sha256": "d9ef896084dc97ac984876853619151aa50f1fdb752faede348da9562e4f5d60",
+    "test_tensor_sha256": "783c457c9453ae671f7a10c0fede12e0995030e5106bd8219b84a10b1413d7a7",
+    "protocol_version": "unilateral-best-so-far-v1"
+  },
+  "evaluation_protocol": {
+    "steps": 0,
+    "step_size": 0.05,
+    "restarts": 0,
+    "random_candidates": 32,
+    "boundary_candidates": true,
+    "grid_points": 0,
+    "seed": 8001,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "candidate_chunk_size": 4,
+    "gradient": false,
+    "agent_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "best_so_far": true,
+    "truthful_candidate_included": true,
+    "model_mode_during_evaluation": "eval",
+    "per_agent_gradient_reduction": "sum",
+    "gain_interpretation": "detected lower estimate of maximum unilateral gain; not a certificate",
+    "elapsed_seconds": 0.10690124984830618
+  },
+  "evaluation_seconds": 0.10940020764246583,
+  "metadata": {
+    "steps": 300,
+    "lr": 0.03,
+    "seed": 1,
+    "validation_sc": 0.41426223516464233,
+    "locations": [
+      [
+        0.14987985789775848
+      ],
+      [
+        0.8163557648658752
+      ],
+      [
+        0.46728596091270447
+      ]
+    ]
+  },
+  "regret_interpretation": "detected unilateral gain; lower estimate of maximum possible gain",
+  "cost_profiles": 300,
+  "regret_profiles": 128
+}

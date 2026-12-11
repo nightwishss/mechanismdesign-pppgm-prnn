@@ -1,0 +1,12 @@
+{
+  "raw_array_checks_passed": true,
+  "source_file_hashes_checked": 704,
+  "main_method_seed_results": 241,
+  "uniform_method_seed_results": 18,
+  "context_method_scenario_seed_results": 30,
+  "search_audit_seeds": 3,
+  "published_numeric_tables_matched": 12,
+  "retrained_models": false,
+  "scope": "Numeric aggregation from saved arrays; context costs also recomputed geometrically. Checkpoints are not required for this operation.",
+  "standard_deviation": "Sample SD across training seeds; blank for one-seed scale results."
+}

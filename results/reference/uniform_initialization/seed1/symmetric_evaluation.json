@@ -1,0 +1,35 @@
+{
+  "method": "symmetric",
+  "seed": 1,
+  "test_profiles": 300,
+  "social_cost": 2.77156925201416,
+  "profile_sd": 0.4942897856235504,
+  "paired_difference_vs_no_phantom": 0.00034841179149225354,
+  "improvement_pct_vs_no_phantom": -0.012595347128808498,
+  "coordinate_output_equal_to_no_phantom_fraction": 0.9866666793823242,
+  "whole_output_equal_to_no_phantom_fraction": 0.949999988079071,
+  "explicit_numpy_multiset_median_max_error": 0.0,
+  "phantoms": [
+    [
+      [
+        0.08084232360124588,
+        0.08588367700576782
+      ],
+      [
+        0.9175826907157898,
+        0.9021904468536377
+      ]
+    ],
+    [
+      [
+        0.0866069421172142,
+        0.07885134965181351
+      ],
+      [
+        0.9094164967536926,
+        0.889978289604187
+      ]
+    ]
+  ],
+  "validation_sc": 2.789644956588745
+}

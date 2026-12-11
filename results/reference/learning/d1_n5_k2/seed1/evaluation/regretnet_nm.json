@@ -1,0 +1,94 @@
+{
+  "method": "regretnet_nm",
+  "data": {
+    "d": 1,
+    "n": 5,
+    "K": 2,
+    "seed": 1,
+    "train_size": 2000,
+    "validation_size": 256,
+    "test_size": 300,
+    "distribution": "independent Uniform([0,1]^d)",
+    "train_seed": 101205,
+    "validation_seed": 10101205,
+    "test_seed": 20101205,
+    "public_partition_seed": 1001
+  },
+  "summary": {
+    "social_cost": 0.6032992601394653,
+    "mean_cost": 0.12065985053777695,
+    "social_cost_profile_sd": 0.1541038453578949,
+    "mean_gain": 0.0019627499859780073,
+    "mean_profile_max_gain": 0.0058493115939199924,
+    "max_detected_gain": 0.013846710324287415,
+    "p99_detected_gain": 0.012563590556383137
+  },
+  "requested_evaluation": {
+    "profiles": 128,
+    "agents": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "steps": 50,
+    "lr": 0.05,
+    "restarts": 4,
+    "random_candidates": 32,
+    "seed": 8001,
+    "gradient": true,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "mechanism_sha256": "762c91ef9f665f0bc0fe9c28bceb3e90957461fe94c2f8f1798a8cb9855928b6",
+    "evaluation_implementation_sha256": "d9ef896084dc97ac984876853619151aa50f1fdb752faede348da9562e4f5d60",
+    "test_tensor_sha256": "e8bff76370a531a285cfb7f4115f6eaaed09df9c6dd1eb3f5aae056a50791ce1",
+    "protocol_version": "unilateral-best-so-far-v1"
+  },
+  "evaluation_protocol": {
+    "steps": 50,
+    "step_size": 0.05,
+    "restarts": 4,
+    "random_candidates": 32,
+    "boundary_candidates": true,
+    "grid_points": 0,
+    "seed": 8001,
+    "batch_size": 16,
+    "agent_batch_size": 4,
+    "candidate_chunk_size": 4,
+    "gradient": true,
+    "agent_indices": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "best_so_far": true,
+    "truthful_candidate_included": true,
+    "model_mode_during_evaluation": "eval",
+    "per_agent_gradient_reduction": "sum",
+    "gain_interpretation": "detected lower estimate of maximum unilateral gain; not a certificate",
+    "elapsed_seconds": 1.0144047089852393
+  },
+  "evaluation_seconds": 1.0183305419050157,
+  "metadata": {
+    "reference_implementation": "PyTorch reference implementation; not author-code reproduction",
+    "config": {
+      "n": 5,
+      "K": 2,
+      "steps": 1000,
+      "batch_size": 64,
+      "seed": 1,
+      "moulin_lr": 0.03,
+      "regret_lr": 0.005,
+      "pairwise_peaks": 5,
+      "penalty": 10.0,
+      "lambda_every": 50,
+      "log_every": 50
+    }
+  },
+  "regret_interpretation": "detected unilateral gain; lower estimate of maximum possible gain",
+  "cost_profiles": 300,
+  "regret_profiles": 128
+}
